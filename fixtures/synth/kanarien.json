@@ -1,0 +1,50 @@
+[
+  {
+    "value": "KANARIE-01",
+    "field": "diar2.reviewExtension"
+  },
+  {
+    "value": "KANARIE-02",
+    "field": "diar2.sentences[0].reviewExtension"
+  },
+  {
+    "value": "KANARIE-03",
+    "field": "diar2.words[0].reviewExtension"
+  },
+  {
+    "value": "KANARIE-04",
+    "field": "diar2.speakers[0].label"
+  },
+  {
+    "value": "KANARIE-05",
+    "field": "diar2.hoerliste[0].art"
+  },
+  {
+    "value": "KANARIE-06",
+    "field": "journal[8].after.text"
+  },
+  {
+    "value": "KANARIE-07",
+    "field": "journal[1].actor"
+  },
+  {
+    "value": "KANARIE-08",
+    "field": "replacements[0].note"
+  },
+  {
+    "value": "KANARIE-09",
+    "field": "journal[0].audioName"
+  },
+  {
+    "value": "KANARIE-10",
+    "field": "annotations[0].text"
+  },
+  {
+    "value": "KANARIE-11",
+    "field": "profileName"
+  },
+  {
+    "value": "KANARIE-12",
+    "field": "audio.LIST.INFO.ICMT"
+  }
+]

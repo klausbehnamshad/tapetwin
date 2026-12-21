@@ -1,0 +1,152 @@
+{
+  "name": "TapeTwin",
+  "id": "tapetwin",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "sampleAudio": {
+    "license": "GPL-3.0-or-later",
+    "source": "fixtures/synth/README.md",
+    "manifest": "fixtures/synth/clips/clips.json"
+  },
+  "description": "Offline review and correction of diar2 transcripts against recorded speech.",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "runtime": "Static browser application",
+  "processing": "local",
+  "networkDuringReview": false,
+  "inputs": [
+    {
+      "pattern": "NAME.diar2.json",
+      "type": "application/json",
+      "format": "diar2-merge"
+    },
+    {
+      "extensions": [
+        "wav",
+        "mp3",
+        "m4a"
+      ],
+      "kind": "audio"
+    },
+    {
+      "pattern": "NAME.tapetwin.journal.jsonl",
+      "optional": true
+    },
+    {
+      "kind": "transcriptionProfile",
+      "type": "application/json",
+      "schema": "schemas/profile.schema.json",
+      "default": "src/einfach.json",
+      "optional": true
+    },
+    {
+      "kind": "nameList",
+      "type": "text/plain",
+      "encoding": "UTF-8",
+      "format": "One name per line",
+      "optional": true,
+      "storage": "session memory"
+    }
+  ],
+  "outputs": [
+    {
+      "pattern": "NAME.tapetwin.zip",
+      "type": "application/zip",
+      "confidential": true,
+      "files": [
+        "arbeitsfassung/NAME.diar2.json",
+        "NAME.tapetwin.journal.jsonl",
+        "NAME.tapetwin.seal.json",
+        "NAME.ersetzungen.json"
+      ],
+      "identifier": {
+        "default": "transkript",
+        "pattern": "^[a-z0-9-]+$"
+      },
+      "textFormats": [
+        {
+          "format": "TXT",
+          "type": "text/plain",
+          "protected": "geschuetzt/KENNUNG.txt",
+          "optionalUnprotected": "arbeitsfassung/NAME.txt"
+        },
+        {
+          "format": "SubRip",
+          "type": "application/x-subrip",
+          "protected": "geschuetzt/KENNUNG.srt",
+          "optionalUnprotected": "arbeitsfassung/NAME.srt"
+        },
+        {
+          "format": "WebVTT",
+          "type": "text/vtt",
+          "protected": "geschuetzt/KENNUNG.vtt",
+          "optionalUnprotected": "arbeitsfassung/NAME.vtt"
+        },
+        {
+          "format": "TEI P5",
+          "type": "application/tei+xml",
+          "protected": "geschuetzt/KENNUNG.tei.xml",
+          "optionalUnprotected": "arbeitsfassung/NAME.tei.xml"
+        },
+        {
+          "format": "QDA text",
+          "type": "text/plain",
+          "protected": "geschuetzt/KENNUNG.qda.txt",
+          "optionalUnprotected": "arbeitsfassung/NAME.qda.txt"
+        }
+      ],
+      "textDefaults": {
+        "selected": "all",
+        "includeUnprotected": false,
+        "encoding": "UTF-8"
+      },
+      "audio": {
+        "protected": "geschuetzt/KENNUNG.wav",
+        "optional": true,
+        "type": "audio/wav",
+        "defaultIncluded": false,
+        "requiresConfirmedIntervals": true,
+        "modes": [
+          "silence",
+          "tone"
+        ],
+        "defaultPaddingMs": 150,
+        "compressedInputLimitSeconds": 1800,
+        "contract": "docs/audio.md"
+      }
+    },
+    {
+      "pattern": "transcript.txt",
+      "requiresReview": true
+    }
+  ],
+  "contract": "docs/contract.md",
+  "schemaVersion": 1,
+  "schemas": [
+    "schemas/journal-line.schema.json",
+    "schemas/header.schema.json",
+    "schemas/action.schema.json",
+    "schemas/seal.schema.json",
+    "schemas/correction.schema.json",
+    "schemas/output-view.schema.json",
+    "schemas/profile.schema.json"
+  ],
+  "verifier": "tools/verify.mjs",
+  "validation": {
+    "teiSchema": "schemas/tei/tei_all.rng",
+    "teiVersion": "4.12.0",
+    "qdaImport": "Import into MAXQDA and ATLAS.ti has not been tested in either application.",
+    "replay": "tools/check-extended.mjs",
+    "audio": "tools/check-audio.mjs",
+    "fixtures": "tools/check-fixtures.mjs"
+  },
+  "stateBoundActions": [
+    "marke_setzen",
+    "marke_entfernen",
+    "satz_verbinden",
+    "ersetzen",
+    "audio_intervall"
+  ]
+}

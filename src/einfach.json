@@ -1,0 +1,9 @@
+{
+  "name": "Einfach",
+  "pause": "({duration})",
+  "gap": "(unv.)",
+  "unclear": "({text}?)",
+  "vocal": "({text})",
+  "incident": "({text})",
+  "cut": "/"
+}

@@ -1,0 +1,159 @@
+{
+  "synth": {
+    "vtt": [
+      {
+        "start": 300,
+        "end": 1805,
+        "voice": "Interviewer",
+        "text": "Wo stand der alte Bahnhof?"
+      },
+      {
+        "start": 2045,
+        "end": 2841,
+        "voice": "Interviewee",
+        "text": "Am Fluss."
+      },
+      {
+        "start": 3060,
+        "end": 4247,
+        "voice": "Interviewer",
+        "text": "War das vor dem Umbau?"
+      },
+      {
+        "start": 4527,
+        "end": 5214,
+        "voice": "Interviewee",
+        "text": "Ja."
+      },
+      {
+        "start": 5534,
+        "end": 9150,
+        "voice": "Interviewee",
+        "text": "[Person 1] hat sehr sehr früh dort gearbeitet."
+      },
+      {
+        "start": 9450,
+        "end": 14158,
+        "voice": "Interviewee",
+        "text": "Im Winter hat [Person 1] Fahrkarten verkauft."
+      },
+      {
+        "start": 10327,
+        "end": 10862,
+        "voice": "Interviewer",
+        "text": "Mhm."
+      },
+      {
+        "start": 14408,
+        "end": 14740,
+        "voice": "Interviewer",
+        "text": "Danke."
+      }
+    ],
+    "srt": [
+      {
+        "start": 300,
+        "end": 1805,
+        "text": "Interviewer: Wo stand der alte Bahnhof?"
+      },
+      {
+        "start": 2045,
+        "end": 2841,
+        "text": "Interviewee: Am Fluss."
+      },
+      {
+        "start": 3060,
+        "end": 4247,
+        "text": "Interviewer: War das vor dem Umbau?"
+      },
+      {
+        "start": 4527,
+        "end": 5214,
+        "text": "Interviewee: Ja."
+      },
+      {
+        "start": 5534,
+        "end": 9150,
+        "text": "Interviewee: [Person 1] hat sehr sehr früh dort gearbeitet."
+      },
+      {
+        "start": 9450,
+        "end": 14158,
+        "text": "Interviewee: Im Winter [Interviewer: Mhm.] hat [Person 1] Fahrkarten verkauft."
+      },
+      {
+        "start": 14408,
+        "end": 14740,
+        "text": "Interviewer: Danke."
+      }
+    ],
+    "qda": [
+      {
+        "speaker": "I",
+        "text": "Wo stand der alte Bahnhof?",
+        "end": 1800,
+        "asides": []
+      },
+      {
+        "speaker": "B",
+        "text": "Am Fluss.",
+        "end": 2800,
+        "asides": []
+      },
+      {
+        "speaker": "I",
+        "text": "War das vor dem Umbau?",
+        "end": 4200,
+        "asides": []
+      },
+      {
+        "speaker": "B",
+        "text": "Ja.",
+        "end": 5200,
+        "asides": []
+      },
+      {
+        "speaker": "B",
+        "text": "[Person 1] hat sehr sehr früh dort gearbeitet. Im Winter (I: Mhm.) hat [Person 1] Fahrkarten verkauft.",
+        "end": 14200,
+        "asides": [
+          {
+            "speaker": "I",
+            "text": "Mhm."
+          }
+        ]
+      },
+      {
+        "speaker": "I",
+        "text": "Danke.",
+        "end": 14700,
+        "asides": []
+      }
+    ]
+  },
+  "marked": {
+    "vtt": [
+      {
+        "start": 0,
+        "end": 6500,
+        "voice": "Interviewee",
+        "text": "Dort (3) (unv.) (Bahnhof?) (lacht) (Tür fällt zu) ab/ [Person 1]."
+      }
+    ],
+    "srt": [
+      {
+        "start": 0,
+        "end": 6500,
+        "text": "Interviewee: Dort (3) (unv.) (Bahnhof?) (lacht) (Tür fällt zu) ab/ [Person 1]."
+      }
+    ],
+    "qda": [
+      {
+        "speaker": "B",
+        "text": "Dort (3) (unv.) (Bahnhof?) (lacht) (Tür fällt zu) ab/ [Person 1].",
+        "end": 6500,
+        "asides": []
+      }
+    ]
+  }
+}

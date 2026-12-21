@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "header.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "seq": {
+      "const": 0
+    },
+    "prev": {
+      "const": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "ts": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+    },
+    "action": {
+      "const": "header"
+    },
+    "schema": {
+      "const": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "diar2Hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "audioHash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "diar2Name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "audioName": {
+      "type": "string",
+      "pattern": "\\S"
+    }
+  },
+  "required": [
+    "seq",
+    "prev",
+    "hash",
+    "ts",
+    "action",
+    "schema",
+    "version",
+    "diar2Hash",
+    "audioHash",
+    "diar2Name",
+    "audioName"
+  ]
+}

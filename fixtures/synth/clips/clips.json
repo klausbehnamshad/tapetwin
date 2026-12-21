@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "engine": "eSpeak NG 1.52.0",
+  "ffmpeg": "ffmpeg version 8.1.1",
+  "examples": {
+    "synth": {
+      "rate": 16000,
+      "samples": 240000,
+      "wavSha256": "2f624fb48543d95f92575ca4cea041b281e55ac13f0bce1547c9c38de115d8ad",
+      "encoded": {
+        "mp3": {
+          "sha256": "61ef0f19fb1202361a719f2d1e62af33f3fe8ce1ad8a6d9da3e90f1f404e54c2"
+        },
+        "m4a": {
+          "sha256": "51f76f28c3a3c6e9cbbf2d8e92c2cf3d839a279c646dbddfa4c3a401a17544b6"
+        }
+      },
+      "clips": [
+        {
+          "example": "synth",
+          "order": 1,
+          "file": "synth-01.wav",
+          "text": "Wo stand der alte Bahnhof?",
+          "voice": "de+m3",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 4800,
+          "length": 24071,
+          "sha256": "e09c76a74739cc79988001b9dd810e4954b0e2025db9dc0667a190de7865b60f",
+          "first": 0,
+          "last": 4
+        },
+        {
+          "example": "synth",
+          "order": 2,
+          "file": "synth-02.wav",
+          "text": "Am Fluss.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 32720,
+          "length": 12723,
+          "sha256": "c1b1c7d171cbb5b0df6e376d59087dd34d407ac3b5daaa293b48d3d3921f7eba",
+          "first": 5,
+          "last": 6
+        },
+        {
+          "example": "synth",
+          "order": 3,
+          "file": "synth-03.wav",
+          "text": "War das vor dem Umbau?",
+          "voice": "de+m3",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 48960,
+          "length": 18986,
+          "sha256": "24d87f674551d0c6b0491be9d11933a6ec9c9a78d6601400ea9fbd353142c2e4",
+          "first": 7,
+          "last": 11
+        },
+        {
+          "example": "synth",
+          "order": 4,
+          "file": "synth-04.wav",
+          "text": "Ja.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 72432,
+          "length": 10985,
+          "sha256": "271824e38051eb84376678c20d3a6ae961a3400bcbdca2a6cdd62af98e0dab4a",
+          "first": 12,
+          "last": 12
+        },
+        {
+          "example": "synth",
+          "order": 5,
+          "file": "synth-05.wav",
+          "text": "Henrike Wallbrunn",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 88544,
+          "length": 19619,
+          "sha256": "b4ae38a9e23e244bf0412e496045c0e6a130935c72b76f406b22b4545083bad4",
+          "first": 13,
+          "last": 14,
+          "protection": "name"
+        },
+        {
+          "example": "synth",
+          "order": 6,
+          "file": "synth-06.wav",
+          "text": "hat sehr sehr früh dort gearbeitet.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 112176,
+          "length": 34222,
+          "sha256": "4b20ff9869aa8f05253f6e746a859f5d4be52f49d44cd7e0a496600762982b83",
+          "first": 15,
+          "last": 20
+        },
+        {
+          "example": "synth",
+          "order": 7,
+          "file": "synth-07.wav",
+          "text": "Im Winter",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 151200,
+          "length": 13391,
+          "sha256": "17ab96c77aecde5502112f0219e3d1f1717b27be584b0f05c19bd377fb6ec4fe",
+          "first": 21,
+          "last": 22
+        },
+        {
+          "example": "synth",
+          "order": 8,
+          "file": "synth-08.wav",
+          "text": "Mhm.",
+          "voice": "de+m3",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 165232,
+          "length": 8557,
+          "sha256": "b8157b2a7aa2dd2b9ff10519423bfcdf2635d789fe83e55e78b6a2d8072f45d4",
+          "first": 23,
+          "last": 23
+        },
+        {
+          "example": "synth",
+          "order": 9,
+          "file": "synth-09.wav",
+          "text": "hat",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 165872,
+          "length": 8882,
+          "sha256": "d20443bc86efd1bddc5bbef6c1b605a1805c3fe53475db19145f0da5b05afac9",
+          "first": 24,
+          "last": 24
+        },
+        {
+          "example": "synth",
+          "order": 10,
+          "file": "synth-10.wav",
+          "text": "Henrike Wallbrunn",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 178768,
+          "length": 19619,
+          "sha256": "b4ae38a9e23e244bf0412e496045c0e6a130935c72b76f406b22b4545083bad4",
+          "first": 25,
+          "last": 26,
+          "protection": "name"
+        },
+        {
+          "example": "synth",
+          "order": 11,
+          "file": "synth-11.wav",
+          "text": "Fahrkarten verkauft.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 202400,
+          "length": 24113,
+          "sha256": "3ccf44b80a13fb5ce74d757c2345d5ba5015e21431ac9b4b345a0ad2f9712916",
+          "first": 27,
+          "last": 28
+        },
+        {
+          "example": "synth",
+          "order": 12,
+          "file": "synth-12.wav",
+          "text": "Danke.",
+          "voice": "de+m3",
+          "parameters": {
+            "speed": 175,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 230528,
+          "length": 5298,
+          "sha256": "da2f5ff42fa4386da4639259f169d8445ad375ff4a3cad158067c87f1d9fc271",
+          "first": 29,
+          "last": 29
+        }
+      ]
+    },
+    "extended": {
+      "rate": 16000,
+      "samples": 384000,
+      "wavSha256": "cc09af106ec74f64c916058d3cf771693f897f522f475194677f1621f608ce94",
+      "encoded": {
+        "mp3": {
+          "sha256": "e3d9b6341f4c6414414f4762bc4f8925f7c01447f4b06f4212d6a17ec4c6af37"
+        },
+        "m4a": {
+          "sha256": "33d9b27deee4a3e52ad7e2c48a008690296244689e8207e711b3d0b475f2ba3f"
+        }
+      },
+      "clips": [
+        {
+          "example": "extended",
+          "order": 1,
+          "file": "extended-01.wav",
+          "text": "Wann begann der Umbau?",
+          "voice": "de+m3",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 4800,
+          "length": 18624,
+          "sha256": "1e23d31770a16333e747389b1b551b87d38eb7c97b189ee33166d59d95c42739",
+          "first": 0,
+          "last": 3
+        },
+        {
+          "example": "extended",
+          "order": 2,
+          "file": "extended-02.wav",
+          "text": "Am vierten",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 32000,
+          "length": 15249,
+          "sha256": "900f53e6d9c69ef21827475f3b72f42202f24ee80f0fcd282d110d75f8ff454b",
+          "first": 4,
+          "last": 5
+        },
+        {
+          "example": "extended",
+          "order": 3,
+          "file": "extended-03.wav",
+          "text": "April",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 51264,
+          "length": 13805,
+          "sha256": "dd42c54427b40ef665b7fab30c622c3544a7fbb07edd92ac487cb3e92724e0e4",
+          "first": 6,
+          "last": 6
+        },
+        {
+          "example": "extended",
+          "order": 4,
+          "file": "extended-04.wav",
+          "text": "neunzehnhundertsechsundsiebzig.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 69072,
+          "length": 36352,
+          "sha256": "1ac8b4c5f7c476f0bfa52da1e6bdc1449afee04483729e4b3c24423cc5740da0",
+          "first": 7,
+          "last": 7
+        },
+        {
+          "example": "extended",
+          "order": 5,
+          "file": "extended-05.wav",
+          "text": "Im",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 110864,
+          "length": 9940,
+          "sha256": "2f1078a963be9b2d89940a0704dae8ccdb7cfa12f622d0b462fa1e44864a7cb3",
+          "first": 8,
+          "last": 8
+        },
+        {
+          "example": "extended",
+          "order": 6,
+          "file": "extended-06.wav",
+          "text": "April",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 124816,
+          "length": 13805,
+          "sha256": "dd42c54427b40ef665b7fab30c622c3544a7fbb07edd92ac487cb3e92724e0e4",
+          "first": 9,
+          "last": 9
+        },
+        {
+          "example": "extended",
+          "order": 7,
+          "file": "extended-07.wav",
+          "text": "traf ich Frau",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 142624,
+          "length": 20887,
+          "sha256": "88c35a63f107f2e8cf2c77b5c00406a6b8cd8bd3110e97ebb3a31ada222a97e9",
+          "first": 10,
+          "last": 12
+        },
+        {
+          "example": "extended",
+          "order": 8,
+          "file": "extended-08.wav",
+          "text": "Henrike Wallbrunn.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 167520,
+          "length": 20932,
+          "sha256": "98122010fec95eee9e654a9ab43026c48808d606af79063d9655379cbe1892ab",
+          "first": 13,
+          "last": 14,
+          "protection": "name"
+        },
+        {
+          "example": "extended",
+          "order": 9,
+          "file": "extended-09.wav",
+          "text": "Wer betreute den Bahnhof?",
+          "voice": "de+m3",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 194064,
+          "length": 24709,
+          "sha256": "fe604d4e8b93fcccaf05b0a0a9159c6a50272f6cbc1b6915ca8b987a141020d4",
+          "first": 15,
+          "last": 18
+        },
+        {
+          "example": "extended",
+          "order": 10,
+          "file": "extended-10.wav",
+          "text": "Henrike Wallbrunn",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 225024,
+          "length": 20932,
+          "sha256": "98122010fec95eee9e654a9ab43026c48808d606af79063d9655379cbe1892ab",
+          "first": 19,
+          "last": 20,
+          "protection": "name"
+        },
+        {
+          "example": "extended",
+          "order": 11,
+          "file": "extended-11.wav",
+          "text": "war dort.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 249968,
+          "length": 13975,
+          "sha256": "d84974e4ce06acb19312947d2bd063c023931f5c5558de9e15e602f2b909ea1e",
+          "first": 21,
+          "last": 22
+        },
+        {
+          "example": "extended",
+          "order": 12,
+          "file": "extended-12.wav",
+          "text": "Und der",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 311952,
+          "length": 12213,
+          "sha256": "6da969a12ea551d3798ac3a9481a66982c72c031eb7ffdbd2fe448c72301eba3",
+          "first": 23,
+          "last": 24
+        },
+        {
+          "example": "extended",
+          "order": 13,
+          "file": "extended-13.wav",
+          "text": "März",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 328176,
+          "length": 12484,
+          "sha256": "25f1f380fe22728668677c302b7925e9873431e25d49248d0b5fc8f1ed10aa0a",
+          "first": 25,
+          "last": 25,
+          "protection": "month"
+        },
+        {
+          "example": "extended",
+          "order": 14,
+          "file": "extended-14.wav",
+          "text": "blieb kalt.",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 344672,
+          "length": 16956,
+          "sha256": "a65cb1119f687b891954c38c68303022ddd26e45cea90c52efbd722722a92ab6",
+          "first": 26,
+          "last": 27
+        },
+        {
+          "example": "extended",
+          "order": 15,
+          "file": "extended-15.wav",
+          "text": "Im Win",
+          "voice": "de+f2",
+          "parameters": {
+            "speed": 165,
+            "pitch": 50,
+            "amplitude": 85,
+            "gap": 0,
+            "deterministic": true
+          },
+          "start": 365472,
+          "length": 14799,
+          "sha256": "a1c33b6f997738f0f840170de48ea52ea1d86b79f14c085acd926597fe6a8e72",
+          "first": 28,
+          "last": 29
+        }
+      ]
+    }
+  }
+}

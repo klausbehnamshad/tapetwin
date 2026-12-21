@@ -1,0 +1,2 @@
+# Keep the upstream RELAX NG file byte-for-byte identical to its published digest.
+schemas/tei/tei_all.rng -text

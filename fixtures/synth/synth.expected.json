@@ -1,0 +1,339 @@
+{
+  "role": true,
+  "status": [
+    "confirmed",
+    "corrected",
+    "deferred",
+    "open"
+  ],
+  "doc": {
+    "speakers": [
+      {
+        "label": "S0",
+        "name": "Interviewer"
+      },
+      {
+        "label": "S1",
+        "name": "Interviewee"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "s:0",
+        "i": 0,
+        "start": 0.3,
+        "end": 1.805,
+        "speaker": "Interviewer",
+        "text": "Wo stand der alte Bahnhof?"
+      },
+      {
+        "id": "s:1",
+        "i": 1,
+        "start": 2.045,
+        "end": 2.841,
+        "speaker": "Interviewee",
+        "text": "Am Fluss."
+      },
+      {
+        "id": "s:n3.1",
+        "i": 2,
+        "start": 3.06,
+        "end": 4.247,
+        "speaker": "Interviewer",
+        "text": "War das vor dem Umbau?"
+      },
+      {
+        "id": "s:2",
+        "i": 3,
+        "start": 4.527,
+        "end": 5.214,
+        "speaker": "Interviewee",
+        "text": "Ja.",
+        "kurzantwort": true
+      },
+      {
+        "id": "s:3",
+        "i": 4,
+        "start": 5.534,
+        "end": 9.15,
+        "speaker": "Interviewee",
+        "text": "Henrike Wallbrunn hat sehr sehr früh dort gearbeitet."
+      },
+      {
+        "id": "s:4",
+        "i": 5,
+        "start": 9.45,
+        "end": 14.158,
+        "speaker": "Interviewee",
+        "text": "Im Winter Mhm. hat Henrike Wallbrunn Fahrkarten verkauft."
+      },
+      {
+        "id": "s:5",
+        "i": 6,
+        "start": 14.408,
+        "end": 14.74,
+        "speaker": "Interviewer",
+        "text": "Danke."
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Interviewer",
+        "sentences": [
+          0
+        ],
+        "einwuerfe": []
+      },
+      {
+        "speaker": "Interviewee",
+        "sentences": [
+          1
+        ],
+        "einwuerfe": []
+      },
+      {
+        "speaker": "Interviewer",
+        "sentences": [
+          2
+        ],
+        "einwuerfe": []
+      },
+      {
+        "speaker": "Interviewee",
+        "sentences": [
+          3
+        ],
+        "einwuerfe": []
+      },
+      {
+        "speaker": "Interviewee",
+        "sentences": [
+          4,
+          5
+        ],
+        "einwuerfe": [
+          {
+            "speaker": "Interviewer",
+            "start": 10.327,
+            "end": 10.862,
+            "text": "Mhm."
+          }
+        ]
+      },
+      {
+        "speaker": "Interviewer",
+        "sentences": [
+          6
+        ],
+        "einwuerfe": []
+      }
+    ],
+    "sample_extension": {
+      "internalNote": "Henrike Wallbrunn"
+    },
+    "words": [
+      {
+        "id": "w:0",
+        "text": "Wo",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:1",
+        "text": "stand",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:2",
+        "text": "der",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:3",
+        "text": "alte",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:4",
+        "text": "Bahnhof?",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:5",
+        "text": "Am",
+        "speaker": "Interviewee",
+        "sentence": 1
+      },
+      {
+        "id": "w:6",
+        "text": "Fluss.",
+        "speaker": "Interviewee",
+        "sentence": 1
+      },
+      {
+        "id": "w:7",
+        "text": "War",
+        "speaker": "Interviewer",
+        "sentence": 2
+      },
+      {
+        "id": "w:8",
+        "text": "das",
+        "speaker": "Interviewer",
+        "sentence": 2
+      },
+      {
+        "id": "w:9",
+        "text": "vor",
+        "speaker": "Interviewer",
+        "sentence": 2
+      },
+      {
+        "id": "w:10",
+        "text": "dem",
+        "speaker": "Interviewer",
+        "sentence": 2
+      },
+      {
+        "id": "w:11",
+        "text": "Umbau?",
+        "speaker": "Interviewer",
+        "sentence": 2
+      },
+      {
+        "id": "w:12",
+        "text": "Ja.",
+        "speaker": "Interviewee",
+        "sentence": 3
+      },
+      {
+        "id": "w:13",
+        "text": "Henrike",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:14",
+        "text": "Wallbrunn",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:15",
+        "text": "hat",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:16",
+        "text": "sehr",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:17",
+        "text": "sehr",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:18",
+        "text": "früh",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:19",
+        "text": "dort",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:20",
+        "text": "gearbeitet.",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:21",
+        "text": "Im",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:22",
+        "text": "Winter",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:23",
+        "text": "Mhm.",
+        "speaker": "Interviewer",
+        "sentence": 5
+      },
+      {
+        "id": "w:24",
+        "text": "hat",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:25",
+        "text": "Henrike",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:26",
+        "text": "Wallbrunn",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:27",
+        "text": "Fahrkarten",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:28",
+        "text": "verkauft.",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:29",
+        "text": "Danke.",
+        "speaker": "Interviewer",
+        "sentence": 6
+      }
+    ]
+  },
+  "marks": [
+    {
+      "id": "m:n6.1",
+      "words": [
+        "w:13",
+        "w:14"
+      ],
+      "text": "Henrike Wallbrunn",
+      "replacement": "[Person 1]",
+      "status": "accepted"
+    },
+    {
+      "id": "m:n6.2",
+      "words": [
+        "w:25",
+        "w:26"
+      ],
+      "text": "Henrike Wallbrunn",
+      "replacement": "[Person 1]",
+      "status": "accepted"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+TapeTwin
+Copyright 2026 TapeTwin contributors
+
+This product includes bundled third-party components. Their license notices
+are included in the distribution alongside the compiled assets.
+
+schemas/tei/tei_all.rng · TEI Consortium, P5 4.12.0, BSD-2-Clause, see schemas/tei/README.md
+
+The TapeTwin source code is licensed under Apache-2.0.
+
+The synthetic recordings in fixtures/synth/ (including the individual
+clips and the demo audio bundled with TapeTwin) are distributed under
+GPL-3.0-or-later. They were synthesized, resampled, trimmed and mixed by
+the TapeTwin contributors with the German voices de+m3 and de+f2 from
+eSpeak NG 1.52.0 by the eSpeak and eSpeak NG contributors.
+Source https://github.com/espeak-ng/espeak-ng/tree/1.52.0
+Commit 4870adfa25b1a32b4361592f1be8a40337c58d6c
+See fixtures/synth/README.md for the source clips, text and synthesis
+instructions and LICENSES/GPL-3.0-or-later.txt for the license text.

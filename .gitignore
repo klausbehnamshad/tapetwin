@@ -1,0 +1,12 @@
+/auftraege/
+/reviews/
+/STAND.md
+/node_modules/
+/dist/
+/test-results/
+/playwright-report/
+.DS_Store
+*.local
+*.tapetwin.zip
+*.tapetwin.journal.jsonl
+*.ersetzungen.json

@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "profile.schema.json",
+  "title": "TapeTwin transcription notation",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[^\\x00-\\x1f\\x7f]+$"
+    },
+    "pause": {
+      "enum": [
+        "({duration})",
+        "[{duration}]",
+        "({duration}s)"
+      ]
+    },
+    "gap": {
+      "enum": [
+        "(unv.)",
+        "[unv.]",
+        "(unverständlich)",
+        "[inaudible]"
+      ]
+    },
+    "unclear": {
+      "enum": [
+        "({text}?)",
+        "[{text}?]"
+      ]
+    },
+    "vocal": {
+      "enum": [
+        "({text})",
+        "[{text}]",
+        "(({text}))"
+      ]
+    },
+    "incident": {
+      "enum": [
+        "({text})",
+        "[{text}]",
+        "(({text}))"
+      ]
+    },
+    "cut": {
+      "enum": [
+        "/",
+        "…",
+        "-"
+      ]
+    }
+  },
+  "required": [
+    "name",
+    "pause",
+    "gap",
+    "unclear",
+    "vocal",
+    "incident",
+    "cut"
+  ],
+  "additionalProperties": false
+}

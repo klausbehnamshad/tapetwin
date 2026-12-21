@@ -1,0 +1,670 @@
+{
+  "tool": "diar2-merge 0.1.0",
+  "meta": {
+    "input": "synth.wav",
+    "input_sha256": "2f624fb48543d95f92575ca4cea041b281e55ac13f0bce1547c9c38de115d8ad",
+    "synthetic": true,
+    "voices": [
+      "de+m3",
+      "de+f2"
+    ],
+    "sample_credit": "Henrike Wallbrunn"
+  },
+  "alignment": "whisperx",
+  "language": "de",
+  "thresholds": {
+    "CHECK_HEAD_S": 5.5,
+    "SHORT_TURN_S": 1,
+    "MERGE_GAP_S": 0.5,
+    "OVERLAP_MIN_S": 0.2
+  },
+  "speakers": [
+    {
+      "label": "S0",
+      "name": "Interviewer"
+    },
+    {
+      "label": "S1",
+      "name": "Interviewee",
+      "display_note": "Henrike Wallbrunn"
+    }
+  ],
+  "second_opinion": true,
+  "words": [
+    {
+      "i": 0,
+      "text": "Wo",
+      "start": 0.3,
+      "end": 0.443,
+      "score": 0.98,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewer",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 0
+    },
+    {
+      "i": 1,
+      "text": "stand",
+      "start": 0.443,
+      "end": 0.801,
+      "score": 0.95,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewer",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 0
+    },
+    {
+      "i": 2,
+      "text": "der",
+      "start": 0.801,
+      "end": 1.016,
+      "score": 0.96,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewer",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 0
+    },
+    {
+      "i": 3,
+      "text": "alte",
+      "start": 1.016,
+      "end": 1.303,
+      "score": 0.91,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewer",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 0
+    },
+    {
+      "i": 4,
+      "text": "Bahnhof?",
+      "start": 1.303,
+      "end": 1.805,
+      "score": 0.97,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewer",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 0
+    },
+    {
+      "i": 5,
+      "text": "Am",
+      "start": 2.045,
+      "end": 2.272,
+      "score": 0.95,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 1
+    },
+    {
+      "i": 6,
+      "text": "Fluss.",
+      "start": 2.272,
+      "end": 2.841,
+      "score": 0.93,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 1
+    },
+    {
+      "i": 7,
+      "text": "War",
+      "start": 3.06,
+      "end": 3.269,
+      "score": 0.52,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 1
+    },
+    {
+      "i": 8,
+      "text": "das",
+      "start": 3.269,
+      "end": 3.479,
+      "score": 0.94,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 1
+    },
+    {
+      "i": 9,
+      "text": "vor",
+      "start": 3.479,
+      "end": 3.688,
+      "score": 0.96,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 1
+    },
+    {
+      "i": 10,
+      "text": "dem",
+      "start": 3.688,
+      "end": 3.898,
+      "score": 0.96,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 1
+    },
+    {
+      "i": 11,
+      "text": "Umbau?",
+      "start": 3.898,
+      "end": 4.247,
+      "score": 0.93,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 1
+    },
+    {
+      "i": 12,
+      "text": "Ja.",
+      "start": 4.527,
+      "end": 5.214,
+      "score": 0.97,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 2
+    },
+    {
+      "i": 13,
+      "text": "Henrike",
+      "start": 5.534,
+      "end": 6.07,
+      "score": 0.92,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 3
+    },
+    {
+      "i": 14,
+      "text": "Wallbrunn",
+      "start": 6.07,
+      "end": 6.761,
+      "score": 0.59,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 3
+    },
+    {
+      "i": 15,
+      "text": "hat",
+      "start": 7.011,
+      "end": 7.232,
+      "score": 0.93,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 3
+    },
+    {
+      "i": 16,
+      "text": "sehr",
+      "start": 7.232,
+      "end": 7.527,
+      "score": 0.95,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 3
+    },
+    {
+      "i": 17,
+      "text": "sehr",
+      "start": 7.527,
+      "end": 7.822,
+      "score": null,
+      "timed": false,
+      "time_source": "geschaetzt",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": null,
+      "sentence": 3
+    },
+    {
+      "i": 18,
+      "text": "früh",
+      "start": 7.822,
+      "end": 8.117,
+      "score": 0.87,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 3
+    },
+    {
+      "i": 19,
+      "text": "dort",
+      "start": 8.117,
+      "end": 8.412,
+      "score": 0.92,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 3
+    },
+    {
+      "i": 20,
+      "text": "gearbeitet.",
+      "start": 8.412,
+      "end": 9.15,
+      "score": 0.88,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 3
+    },
+    {
+      "i": 21,
+      "text": "Im",
+      "start": 9.45,
+      "end": 9.659,
+      "score": 0.97,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 4
+    },
+    {
+      "i": 22,
+      "text": "Winter",
+      "start": 9.659,
+      "end": 10.287,
+      "score": 0.95,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 4
+    },
+    {
+      "i": 23,
+      "text": "Mhm.",
+      "start": 10.327,
+      "end": 10.862,
+      "score": 0.53,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewer",
+      "speaker_raw": "S0",
+      "overlap": true,
+      "overlap_speakers": [
+        "S0",
+        "S1"
+      ],
+      "einwurf": true,
+      "second_opinion": "overlap",
+      "sentence": 4
+    },
+    {
+      "i": 24,
+      "text": "hat",
+      "start": 10.367,
+      "end": 10.923,
+      "score": 0.85,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": true,
+      "overlap_speakers": [
+        "S0",
+        "S1"
+      ],
+      "einwurf": false,
+      "second_opinion": "overlap",
+      "sentence": 4
+    },
+    {
+      "i": 25,
+      "text": "Henrike",
+      "start": 11.173,
+      "end": 11.709,
+      "score": 0.96,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 4
+    },
+    {
+      "i": 26,
+      "text": "Wallbrunn",
+      "start": 11.709,
+      "end": 12.4,
+      "score": 0.87,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 4
+    },
+    {
+      "i": 27,
+      "text": "Fahrkarten",
+      "start": 12.65,
+      "end": 13.487,
+      "score": 0.98,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 4
+    },
+    {
+      "i": 28,
+      "text": "verkauft.",
+      "start": 13.487,
+      "end": 14.158,
+      "score": 0.94,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewee",
+      "speaker_raw": "S1",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S1",
+      "sentence": 4
+    },
+    {
+      "i": 29,
+      "text": "Danke.",
+      "start": 14.408,
+      "end": 14.74,
+      "score": 0.97,
+      "timed": true,
+      "time_source": "whisperx",
+      "speaker": "Interviewer",
+      "speaker_raw": "S0",
+      "overlap": false,
+      "overlap_speakers": [],
+      "einwurf": false,
+      "second_opinion": "S0",
+      "sentence": 5
+    }
+  ],
+  "sentences": [
+    {
+      "i": 0,
+      "start": 0.3,
+      "end": 1.805,
+      "speaker": "Interviewer",
+      "text": "Wo stand der alte Bahnhof?",
+      "sprecherwechsel_im_satz": false,
+      "kurzantwort": false
+    },
+    {
+      "i": 1,
+      "start": 2.045,
+      "end": 4.247,
+      "speaker": "Interviewee",
+      "text": "Am Fluss. War das vor dem Umbau?",
+      "sprecherwechsel_im_satz": true,
+      "kurzantwort": false
+    },
+    {
+      "i": 2,
+      "start": 4.527,
+      "end": 5.214,
+      "speaker": "Interviewee",
+      "text": "Ja.",
+      "sprecherwechsel_im_satz": false,
+      "kurzantwort": true
+    },
+    {
+      "i": 3,
+      "start": 5.534,
+      "end": 9.15,
+      "speaker": "Interviewee",
+      "text": "Henrike Wallbrunn hat sehr sehr früh dort gearbeitet.",
+      "sprecherwechsel_im_satz": false,
+      "kurzantwort": false
+    },
+    {
+      "i": 4,
+      "start": 9.45,
+      "end": 14.158,
+      "speaker": "Interviewee",
+      "text": "Im Winter Mhm. hat Henrike Wallbrunn Fahrkarten verkauft.",
+      "sprecherwechsel_im_satz": false,
+      "kurzantwort": false
+    },
+    {
+      "i": 5,
+      "start": 14.408,
+      "end": 14.74,
+      "speaker": "Interviewer",
+      "text": "Danke.",
+      "sprecherwechsel_im_satz": false,
+      "kurzantwort": false
+    }
+  ],
+  "turns": [
+    {
+      "speaker": "Interviewer",
+      "start": 0.3,
+      "end": 1.805,
+      "sentences": [
+        0
+      ],
+      "einwuerfe": []
+    },
+    {
+      "speaker": "Interviewee",
+      "start": 2.045,
+      "end": 4.247,
+      "sentences": [
+        1
+      ],
+      "einwuerfe": []
+    },
+    {
+      "speaker": "Interviewee",
+      "start": 4.527,
+      "end": 5.214,
+      "sentences": [
+        2
+      ],
+      "einwuerfe": []
+    },
+    {
+      "speaker": "Interviewee",
+      "start": 5.534,
+      "end": 14.158,
+      "sentences": [
+        3,
+        4
+      ],
+      "einwuerfe": [
+        {
+          "speaker": "Interviewer",
+          "start": 10.327,
+          "end": 10.862,
+          "text": "Mhm."
+        }
+      ]
+    },
+    {
+      "speaker": "Interviewer",
+      "start": 14.408,
+      "end": 14.74,
+      "sentences": [
+        5
+      ],
+      "einwuerfe": []
+    }
+  ],
+  "hoerliste": [
+    {
+      "art": "Nemotron und pyannote uneins",
+      "start": 2.045,
+      "end": 4.247,
+      "text": "Am Fluss. War das vor dem Umbau?"
+    },
+    {
+      "art": "Sprecherwechsel im Satz",
+      "start": 2.045,
+      "end": 4.247,
+      "text": "Am Fluss. War das vor dem Umbau?"
+    },
+    {
+      "art": "Überlappung",
+      "start": 10.327,
+      "end": 10.862,
+      "text": "Mhm. hat Henrike",
+      "note": "Henrike Wallbrunn"
+    },
+    {
+      "art": "sehr kurzer Turn",
+      "start": 14.408,
+      "end": 14.74,
+      "text": "Interviewer: Danke."
+    }
+  ],
+  "hoerliste_ausgeblendet": [
+    {
+      "art": "Überlappung",
+      "start": 4.35,
+      "end": 4.5,
+      "grund": "ohne Wort"
+    }
+  ],
+  "sample_extension": {
+    "internalNote": "Henrike Wallbrunn"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "identifier": "marken",
+  "roles": [
+    {"id":"interviewer","label":"Interviewer","code":"I"},
+    {"id":"befragt","label":"Interviewee","code":"B"}
+  ],
+  "changes": [{"action":"rolle_geprueft","count":1}],
+  "turns": [{
+    "role":"befragt", "start":0, "end":6.5,
+    "sentences":[{
+      "role":"befragt", "start":0, "end":6.5,
+      "parts":[
+        {"kind":"word","text":"Dort","start":0,"end":0.5},
+        {"kind":"pause","duration":3,"start":0.5,"end":3.5},
+        {"kind":"gap","start":3.5,"end":3.8},
+        {"kind":"unclear","text":"Bahnhof","start":3.8,"end":4.1},
+        {"kind":"vocal","text":"lacht","start":4.1,"end":4.4},
+        {"kind":"incident","text":"Tür fällt zu","start":4.4,"end":5.5},
+        {"kind":"word","text":"ab","start":5.5,"end":5.7},
+        {"kind":"cut","start":5.7,"end":5.7},
+        {"kind":"name","type":"person","text":"[Person 1]","prefix":"","suffix":".","start":5.7,"end":6.5}
+      ]
+    }]
+  }]
+}

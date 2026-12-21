@@ -1,0 +1,391 @@
+{
+  "role": true,
+  "status": [
+    "confirmed",
+    "corrected"
+  ],
+  "doc": {
+    "speakers": [
+      {
+        "label": "S0",
+        "name": "Interviewer"
+      },
+      {
+        "label": "S1",
+        "name": "Interviewee"
+      }
+    ],
+    "sentences": [
+      {
+        "id": "s:0",
+        "i": 0,
+        "start": 0.3,
+        "end": 1.464,
+        "speaker": "Interviewer",
+        "text": "Wann begann der Umbau?"
+      },
+      {
+        "id": "s:1",
+        "i": 1,
+        "start": 2,
+        "end": 6.589,
+        "speaker": "Interviewee",
+        "text": "Am 4. April 1976."
+      },
+      {
+        "id": "s:3",
+        "i": 2,
+        "start": 6.929,
+        "end": 11.779,
+        "speaker": "Interviewee",
+        "text": "Im April traf ich Frau Henrike Wallbrunn."
+      },
+      {
+        "id": "s:n5.1",
+        "i": 3,
+        "start": 12.129,
+        "end": 13.674,
+        "speaker": "Interviewer",
+        "text": "Wer betreute den Bahnhof?"
+      },
+      {
+        "id": "s:4",
+        "i": 4,
+        "start": 14.064,
+        "end": 16.497,
+        "speaker": "Interviewee",
+        "text": "Henrike Wallbrunn war dort."
+      },
+      {
+        "id": "s:5",
+        "i": 5,
+        "start": 19.497,
+        "end": 22.602,
+        "speaker": "Interviewee",
+        "text": "Und der März blieb kalt."
+      },
+      {
+        "id": "s:6",
+        "i": 6,
+        "start": 22.842,
+        "end": 23.767,
+        "speaker": "Interviewee",
+        "text": "Im Win"
+      }
+    ],
+    "words": [
+      {
+        "id": "w:0",
+        "text": "Wann",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:1",
+        "text": "begann",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:2",
+        "text": "der",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:3",
+        "text": "Umbau?",
+        "speaker": "Interviewer",
+        "sentence": 0
+      },
+      {
+        "id": "w:4",
+        "text": "Am",
+        "speaker": "Interviewee",
+        "sentence": 1
+      },
+      {
+        "id": "w:5",
+        "text": "4.",
+        "speaker": "Interviewee",
+        "sentence": 1
+      },
+      {
+        "id": "w:n19.1",
+        "text": "April",
+        "speaker": "Interviewee",
+        "sentence": 1,
+        "time_source": "korrektur"
+      },
+      {
+        "id": "w:7",
+        "text": "1976.",
+        "speaker": "Interviewee",
+        "sentence": 1
+      },
+      {
+        "id": "w:8",
+        "text": "Im",
+        "speaker": "Interviewee",
+        "sentence": 2
+      },
+      {
+        "id": "w:n19.2",
+        "text": "April",
+        "speaker": "Interviewee",
+        "sentence": 2,
+        "time_source": "korrektur"
+      },
+      {
+        "id": "w:10",
+        "text": "traf",
+        "speaker": "Interviewee",
+        "sentence": 2
+      },
+      {
+        "id": "w:11",
+        "text": "ich",
+        "speaker": "Interviewee",
+        "sentence": 2
+      },
+      {
+        "id": "w:12",
+        "text": "Frau",
+        "speaker": "Interviewee",
+        "sentence": 2
+      },
+      {
+        "id": "w:13",
+        "text": "Henrike",
+        "speaker": "Interviewee",
+        "sentence": 2
+      },
+      {
+        "id": "w:14",
+        "text": "Wallbrunn.",
+        "speaker": "Interviewee",
+        "sentence": 2
+      },
+      {
+        "id": "w:15",
+        "text": "Wer",
+        "speaker": "Interviewer",
+        "sentence": 3
+      },
+      {
+        "id": "w:16",
+        "text": "betreute",
+        "speaker": "Interviewer",
+        "sentence": 3
+      },
+      {
+        "id": "w:17",
+        "text": "den",
+        "speaker": "Interviewer",
+        "sentence": 3
+      },
+      {
+        "id": "w:18",
+        "text": "Bahnhof?",
+        "speaker": "Interviewer",
+        "sentence": 3
+      },
+      {
+        "id": "w:19",
+        "text": "Henrike",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:20",
+        "text": "Wallbrunn",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:21",
+        "text": "war",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:22",
+        "text": "dort.",
+        "speaker": "Interviewee",
+        "sentence": 4
+      },
+      {
+        "id": "w:23",
+        "text": "Und",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:24",
+        "text": "der",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:25",
+        "text": "März",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:26",
+        "text": "blieb",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:27",
+        "text": "kalt.",
+        "speaker": "Interviewee",
+        "sentence": 5
+      },
+      {
+        "id": "w:n7.1",
+        "text": "Im",
+        "speaker": "Interviewee",
+        "sentence": 6,
+        "time_source": "korrektur"
+      },
+      {
+        "id": "w:29",
+        "text": "Win",
+        "speaker": "Interviewee",
+        "sentence": 6
+      }
+    ],
+    "turns": [
+      {
+        "speaker": "Interviewer",
+        "sentences": [
+          0
+        ]
+      },
+      {
+        "speaker": "Interviewee",
+        "sentences": [
+          1,
+          2
+        ]
+      },
+      {
+        "speaker": "Interviewer",
+        "sentences": [
+          3
+        ]
+      },
+      {
+        "speaker": "Interviewee",
+        "sentences": [
+          4,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "aliases": {
+    "s:2": "s:1"
+  },
+  "annotations": [
+    {
+      "marke": "m:15",
+      "typ": "pause",
+      "satz": "s:4",
+      "nach_wort": "w:22",
+      "zeit": 16.497,
+      "dauer": 3
+    },
+    {
+      "marke": "m:16",
+      "typ": "gap",
+      "satz": "s:5",
+      "nach_wort": "w:26",
+      "zeit": 22.131
+    },
+    {
+      "marke": "m:17",
+      "typ": "vocal",
+      "satz": "s:5",
+      "nach_wort": "w:27",
+      "zeit": 22.602,
+      "text": "lacht"
+    },
+    {
+      "marke": "m:18",
+      "typ": "cut",
+      "satz": "s:6",
+      "nach_wort": "w:29",
+      "zeit": 23.767
+    }
+  ],
+  "marks": [
+    {
+      "id": "m:n8.1",
+      "status": "accepted",
+      "replacement": "[Person 1]",
+      "text": "Henrike Wallbrunn",
+      "words": [
+        "w:13",
+        "w:14"
+      ]
+    },
+    {
+      "id": "m:n8.2",
+      "status": "accepted",
+      "replacement": "[Person 1]",
+      "text": "Henrike Wallbrunn",
+      "words": [
+        "w:19",
+        "w:20"
+      ]
+    },
+    {
+      "id": "m:n10.1",
+      "status": "accepted",
+      "replacement": "[Datum 1]",
+      "text": "März",
+      "words": [
+        "w:25"
+      ]
+    },
+    {
+      "id": "m:n10.2",
+      "status": "rejected",
+      "words": [
+        "w:6"
+      ]
+    },
+    {
+      "id": "m:n10.3",
+      "status": "rejected",
+      "words": [
+        "w:9"
+      ]
+    }
+  ],
+  "audio": [
+    {
+      "spanne": "m:n8.1",
+      "start": 10.32,
+      "ende": 11.929,
+      "bestaetigt": true
+    },
+    {
+      "spanne": "m:n8.2",
+      "start": 13.914,
+      "ende": 15.523,
+      "bestaetigt": true
+    },
+    {
+      "spanne": "m:n10.1",
+      "start": 20.361,
+      "ende": 21.442,
+      "bestaetigt": true
+    }
+  ]
+}

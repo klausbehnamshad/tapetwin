@@ -1,0 +1,1146 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "action.schema.json",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "rolle_geprueft"
+        },
+        "target": {
+          "const": "rolle"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {},
+          "required": []
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "rollen_getauscht"
+        },
+        "target": {
+          "const": "rolle"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {},
+          "required": []
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "hinweis_entschieden"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^h:\\d+$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "status": {
+              "enum": [
+                "confirmed",
+                "corrected",
+                "deferred"
+              ]
+            }
+          },
+          "required": [
+            "status"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "satz_text"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "text"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "satz_sprecher"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "speaker": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "speaker"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "satz_teilen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "word": {
+              "type": "string",
+              "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+            },
+            "hint": {
+              "type": "string",
+              "pattern": "^h:\\d+$"
+            }
+          },
+          "required": [
+            "word"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "schutz_setzen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "end": {
+              "type": "string",
+              "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+            },
+            "category": {
+              "enum": [
+                "Person",
+                "Ort",
+                "Organisation",
+                "Datum",
+                "Sonstiges"
+              ]
+            }
+          },
+          "required": [
+            "end",
+            "category"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "schutz_bestaetigen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^(?:all|m:n[1-9]\\d*\\.[1-9]\\d*)$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {},
+          "required": []
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "schutz_verwerfen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^(?:all|m:n[1-9]\\d*\\.[1-9]\\d*)$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {},
+          "required": []
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "rueckgaengig"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^seq:[1-9]\\d*$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "seq": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "seq"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "marke_setzen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^m:[1-9]\\d*$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "marke": {
+              "type": "string",
+              "pattern": "^m:[1-9]\\d*$"
+            },
+            "satz": {
+              "type": "string",
+              "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+            },
+            "nach_wort": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "zeit": {
+              "type": "number",
+              "minimum": 0
+            },
+            "typ": {
+              "const": "pause"
+            },
+            "dauer": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "required": [
+            "basis",
+            "marke",
+            "satz",
+            "nach_wort",
+            "zeit",
+            "typ",
+            "dauer"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "marke_setzen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^m:[1-9]\\d*$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "marke": {
+              "type": "string",
+              "pattern": "^m:[1-9]\\d*$"
+            },
+            "satz": {
+              "type": "string",
+              "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+            },
+            "nach_wort": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "zeit": {
+              "type": "number",
+              "minimum": 0
+            },
+            "typ": {
+              "enum": [
+                "gap",
+                "cut"
+              ]
+            }
+          },
+          "required": [
+            "basis",
+            "marke",
+            "satz",
+            "nach_wort",
+            "zeit",
+            "typ"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "marke_setzen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^m:[1-9]\\d*$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "marke": {
+              "type": "string",
+              "pattern": "^m:[1-9]\\d*$"
+            },
+            "satz": {
+              "type": "string",
+              "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+            },
+            "nach_wort": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "zeit": {
+              "type": "number",
+              "minimum": 0
+            },
+            "typ": {
+              "enum": [
+                "vocal",
+                "incident",
+                "unclear"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "required": [
+            "basis",
+            "marke",
+            "satz",
+            "nach_wort",
+            "zeit",
+            "typ",
+            "text"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "marke_entfernen"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^m:[1-9]\\d*$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "marke": {
+              "type": "string",
+              "pattern": "^m:[1-9]\\d*$"
+            }
+          },
+          "required": [
+            "basis",
+            "marke"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "satz_verbinden"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "erster": {
+              "type": "string",
+              "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+            },
+            "zweiter": {
+              "type": "string",
+              "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+            }
+          },
+          "required": [
+            "basis",
+            "erster",
+            "zweiter"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "ersetzen"
+        },
+        "target": {
+          "const": "transkript"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "suche": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "ersatz": {
+              "type": "string"
+            },
+            "gross_klein": {
+              "type": "boolean"
+            },
+            "ziele": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "satz": {
+                    "type": "string",
+                    "pattern": "^s:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+                  },
+                  "von": {
+                    "type": "string",
+                    "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+                  },
+                  "bis": {
+                    "type": "string",
+                    "pattern": "^w:(?:\\d+|n[1-9]\\d*\\.[1-9]\\d*)$"
+                  },
+                  "vorher": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "satz",
+                  "von",
+                  "bis",
+                  "vorher"
+                ]
+              }
+            },
+            "uebersprungen": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "basis",
+            "suche",
+            "ersatz",
+            "gross_klein",
+            "ziele",
+            "uebersprungen"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "prev": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "ts": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$"
+        },
+        "actor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "action": {
+          "const": "audio_intervall"
+        },
+        "target": {
+          "type": "string",
+          "pattern": "^m:n[1-9]\\d*\\.[1-9]\\d*(?:\\+m:n[1-9]\\d*\\.[1-9]\\d*)*$"
+        },
+        "after": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "basis": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "spanne": {
+              "type": "string",
+              "pattern": "^m:n[1-9]\\d*\\.[1-9]\\d*(?:\\+m:n[1-9]\\d*\\.[1-9]\\d*)*$"
+            },
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "ende": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "bestaetigt": {
+              "type": "boolean"
+            },
+            "modus": {
+              "enum": [
+                "silence",
+                "tone"
+              ]
+            }
+          },
+          "required": [
+            "basis",
+            "spanne",
+            "start",
+            "ende",
+            "bestaetigt"
+          ]
+        }
+      },
+      "required": [
+        "seq",
+        "prev",
+        "hash",
+        "ts",
+        "actor",
+        "action",
+        "target",
+        "after"
+      ]
+    }
+  ]
+}

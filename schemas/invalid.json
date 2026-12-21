@@ -1,0 +1,268 @@
+{
+  "header": {
+    "action": "header",
+    "audioHash": "bad",
+    "audioName": "synth.wav",
+    "diar2Hash": "e01314d76f7becf7910919ff06975c56987c33394c02ad9daabadf8ea2ef2ddd",
+    "diar2Name": "synth.diar2.json",
+    "hash": "7326e8922f0a6194a9147dc252e62ff8192ef5438c0b7a829d5b1041c707193e",
+    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema": 1,
+    "seq": 0,
+    "ts": "2026-12-20T10:00:00.000Z",
+    "version": "0.1.0"
+  },
+  "action": [
+    {
+      "action": "rolle_geprueft",
+      "actor": "DEMO",
+      "after": {
+        "extra": false
+      },
+      "hash": "401b25c8e46f4ceeb1a1876af7e89ff461e4eeb6481e6fb5f01e54cdf5436de8",
+      "prev": "7326e8922f0a6194a9147dc252e62ff8192ef5438c0b7a829d5b1041c707193e",
+      "seq": 1,
+      "target": "rolle",
+      "ts": "2026-12-20T10:00:05.000Z"
+    },
+    {
+      "action": "hinweis_entschieden",
+      "actor": "DEMO",
+      "after": {
+        "status": "confirmed",
+        "extra": false
+      },
+      "hash": "cc85c7f153b5804db6639fd905bce58be2907b7984192187429701c54e18ae71",
+      "prev": "401b25c8e46f4ceeb1a1876af7e89ff461e4eeb6481e6fb5f01e54cdf5436de8",
+      "seq": 2,
+      "target": "h:0",
+      "ts": "2026-12-20T10:00:10.000Z"
+    },
+    {
+      "action": "satz_teilen",
+      "actor": "DEMO",
+      "after": {
+        "hint": "h:1",
+        "word": "w:7",
+        "extra": false
+      },
+      "hash": "1e54b83ee676e7745a00a14c088620b4c060e6add6349a29252925ef34959094",
+      "prev": "cc85c7f153b5804db6639fd905bce58be2907b7984192187429701c54e18ae71",
+      "seq": 3,
+      "target": "s:1",
+      "ts": "2026-12-20T10:00:15.000Z"
+    },
+    {
+      "action": "satz_sprecher",
+      "actor": "DEMO",
+      "after": {
+        "speaker": "Interviewer",
+        "extra": false
+      },
+      "hash": "e59da2de4a0e7423a54035e1599f6a8550638e82c0088d8aa4cb2e9632df0fc9",
+      "prev": "1e54b83ee676e7745a00a14c088620b4c060e6add6349a29252925ef34959094",
+      "seq": 4,
+      "target": "s:n3.1",
+      "ts": "2026-12-20T10:00:20.000Z"
+    },
+    {
+      "action": "hinweis_entschieden",
+      "actor": "DEMO",
+      "after": {
+        "status": "deferred",
+        "extra": false
+      },
+      "hash": "3abac3ccf62f8dd4f74bd40fd69069a8c0d96aded93c2f41d881e52f74366590",
+      "prev": "e59da2de4a0e7423a54035e1599f6a8550638e82c0088d8aa4cb2e9632df0fc9",
+      "seq": 5,
+      "target": "h:2",
+      "ts": "2026-12-20T10:00:25.000Z"
+    },
+    {
+      "action": "schutz_setzen",
+      "actor": "DEMO",
+      "after": {
+        "category": "Person",
+        "end": "w:14",
+        "extra": false
+      },
+      "hash": "a6038ff1771b3c128e8720362869fd9727e94212ef4f54fbac9dc0f4992f5a7b",
+      "prev": "3abac3ccf62f8dd4f74bd40fd69069a8c0d96aded93c2f41d881e52f74366590",
+      "seq": 6,
+      "target": "w:13",
+      "ts": "2026-12-20T10:00:30.000Z"
+    },
+    {
+      "action": "schutz_bestaetigen",
+      "actor": "DEMO",
+      "after": {
+        "extra": false
+      },
+      "hash": "7cbf79966e9ef909dfea1020c73e1045d841fcd402eef049a66500972178b504",
+      "prev": "a6038ff1771b3c128e8720362869fd9727e94212ef4f54fbac9dc0f4992f5a7b",
+      "seq": 7,
+      "target": "all",
+      "ts": "2026-12-20T10:00:35.000Z"
+    },
+    {
+      "seq": 2,
+      "prev": "401b25c8e46f4ceeb1a1876af7e89ff461e4eeb6481e6fb5f01e54cdf5436de8",
+      "hash": "2f855d6a10945b9b3cc6117354576503a00a77690a922c552a6bfa9ce03c6565",
+      "ts": "2026-12-20T10:05:00.000Z",
+      "actor": "QA",
+      "action": "rollen_getauscht",
+      "target": "rolle",
+      "after": {
+        "extra": false
+      }
+    },
+    {
+      "seq": 2,
+      "prev": "401b25c8e46f4ceeb1a1876af7e89ff461e4eeb6481e6fb5f01e54cdf5436de8",
+      "hash": "eae02b67bd4c5bba6e542392d669b8d743a5d3563cfde4b4651b3afbf8ea4332",
+      "ts": "2026-12-20T10:05:00.000Z",
+      "actor": "QA",
+      "action": "satz_text",
+      "target": "s:1",
+      "after": {
+        "text": "Am Flussufer.",
+        "extra": false
+      }
+    },
+    {
+      "seq": 7,
+      "prev": "a6038ff1771b3c128e8720362869fd9727e94212ef4f54fbac9dc0f4992f5a7b",
+      "hash": "a181340c1b07cdb94fdf6072fbdc0b1de0a82d8f281abecf2f765b5fe7478d1f",
+      "ts": "2026-12-20T10:05:00.000Z",
+      "actor": "QA",
+      "action": "schutz_verwerfen",
+      "target": "all",
+      "after": {
+        "extra": false
+      }
+    },
+    {
+      "seq": 2,
+      "prev": "401b25c8e46f4ceeb1a1876af7e89ff461e4eeb6481e6fb5f01e54cdf5436de8",
+      "hash": "9f496a1d778259ae3027a2cf2efbb3764d7cbc4b1b55d7648b66f1b9dda6506a",
+      "ts": "2026-12-20T10:05:00.000Z",
+      "actor": "QA",
+      "action": "rueckgaengig",
+      "target": "seq:1",
+      "after": {
+        "seq": 1,
+        "extra": false
+      }
+    },
+    {
+      "seq": 8,
+      "prev": "7cbf79966e9ef909dfea1020c73e1045d841fcd402eef049a66500972178b504",
+      "hash": "ab14108b6a71a69ed3db41412d7592d88b7b3259f9bf59b3eafd11a87f816c2f",
+      "ts": "2026-12-20T14:00:00.000Z",
+      "actor": "QA",
+      "action": "satz_verbinden",
+      "target": "s:3",
+      "after": {
+        "basis": "x",
+        "erster": "s:3",
+        "zweiter": "s:4"
+      }
+    },
+    {
+      "seq": 9,
+      "prev": "ab14108b6a71a69ed3db41412d7592d88b7b3259f9bf59b3eafd11a87f816c2f",
+      "hash": "62c498b0b3ccda331e3f9e6c8fd014bad8478f08c68770fca4cd342239bbad1a",
+      "ts": "2026-12-20T14:00:00.000Z",
+      "actor": "QA",
+      "action": "marke_setzen",
+      "target": "m:9",
+      "after": {
+        "basis": "9d21e97f6204fb3ba6e0586a7093a93bdf945aa138e4b5aa107bc375c192fe8b",
+        "dauer": 0,
+        "marke": "m:9",
+        "nach_wort": "w:15",
+        "satz": "s:3",
+        "typ": "pause",
+        "zeit": 7.59
+      }
+    },
+    {
+      "seq": 10,
+      "prev": "62c498b0b3ccda331e3f9e6c8fd014bad8478f08c68770fca4cd342239bbad1a",
+      "hash": "49e74e24aecf63b6819ca81424e43f279d6863cac4f0f76615dbec106b334d1a",
+      "ts": "2026-12-20T14:00:00.000Z",
+      "actor": "QA",
+      "action": "ersetzen",
+      "target": "transkript",
+      "after": {
+        "basis": "9d21e97f6204fb3ba6e0586a7093a93bdf945aa138e4b5aa107bc375c192fe8b",
+        "ersatz": "ganz",
+        "gross_klein": true,
+        "suche": "sehr",
+        "uebersprungen": 0,
+        "ziele": []
+      }
+    },
+    {
+      "seq": 11,
+      "prev": "49e74e24aecf63b6819ca81424e43f279d6863cac4f0f76615dbec106b334d1a",
+      "hash": "c84dbbbac8338bd04a86c62f5ad1b7891bc5a773e560968178caebb58fa8d23d",
+      "ts": "2026-12-20T14:00:00.000Z",
+      "actor": "QA",
+      "action": "marke_entfernen",
+      "target": "m:9",
+      "after": {
+        "basis": "1fc332a293b5ff6115f635800c998e96395bd2919b2a3f1184fa906fb4ee96a8",
+        "marke": "m:n1.1"
+      }
+    },
+    {
+      "seq": 12,
+      "prev": "c84dbbbac8338bd04a86c62f5ad1b7891bc5a773e560968178caebb58fa8d23d",
+      "hash": "e411b55d97715cb03aac038c70207f2a1c0a04d45afd5b13575c98e22cab980c",
+      "ts": "2026-12-20T14:00:00.000Z",
+      "actor": "QA",
+      "action": "audio_intervall",
+      "target": "m:n6.1",
+      "after": {
+        "basis": "1fc332a293b5ff6115f635800c998e96395bd2919b2a3f1184fa906fb4ee96a8",
+        "bestaetigt": true,
+        "ende": 7,
+        "spanne": "m:n6.1+",
+        "start": 5.9
+      }
+    }
+  ],
+  "journal-line": {
+    "action": "rolle_geprueft",
+    "actor": " ",
+    "after": {},
+    "hash": "401b25c8e46f4ceeb1a1876af7e89ff461e4eeb6481e6fb5f01e54cdf5436de8",
+    "prev": "7326e8922f0a6194a9147dc252e62ff8192ef5438c0b7a829d5b1041c707193e",
+    "seq": 1,
+    "target": "rolle",
+    "ts": "2026-12-20T10:00:05.000Z"
+  },
+  "seal": {
+    "lines": -1,
+    "lastHash": "7cbf79966e9ef909dfea1020c73e1045d841fcd402eef049a66500972178b504"
+  },
+  "correction": {
+    "header": {
+      "action": "header",
+      "audioHash": "2a22d9e5389f8d6ea7dc7e97e10e59e3743af4949ffa5231d453be180307ff03",
+      "audioName": "synth.wav",
+      "diar2Hash": "e01314d76f7becf7910919ff06975c56987c33394c02ad9daabadf8ea2ef2ddd",
+      "diar2Name": "synth.diar2.json",
+      "hash": "7326e8922f0a6194a9147dc252e62ff8192ef5438c0b7a829d5b1041c707193e",
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema": 1,
+      "seq": 0,
+      "ts": "2026-12-20T10:00:00.000Z",
+      "version": "0.1.0"
+    },
+    "lastHash": "7cbf79966e9ef909dfea1020c73e1045d841fcd402eef049a66500972178b504",
+    "version": "0.1.0",
+    "open": -1
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "output-view.schema.json",
+  "title": "TapeTwin text export view",
+  "type": "object",
+  "properties": {
+    "identifier": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(interviewer|befragt|sprecher-([3-9]|[1-9][0-9]+))$"
+          },
+          "label": {
+            "type": "string",
+            "pattern": "^(Interviewer|Interviewee|Speaker ([3-9]|[1-9][0-9]+))$"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^(I|B|S([3-9]|[1-9][0-9]+))$"
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "code"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "enum": [
+              "rolle_geprueft",
+              "rollen_getauscht",
+              "hinweis_entschieden",
+              "satz_text",
+              "satz_sprecher",
+              "satz_teilen",
+              "schutz_setzen",
+              "schutz_bestaetigen",
+              "schutz_verwerfen",
+              "rueckgaengig",
+              "marke_setzen",
+              "marke_entfernen",
+              "satz_verbinden",
+              "ersetzen",
+              "audio_intervall"
+            ]
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "action",
+          "count"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "turns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "number",
+            "minimum": 0
+          },
+          "end": {
+            "type": "number",
+            "minimum": 0
+          },
+          "role": {
+            "type": "string",
+            "pattern": "^(interviewer|befragt|sprecher-([3-9]|[1-9][0-9]+))$"
+          },
+          "sentences": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "role": {
+                  "type": "string",
+                  "pattern": "^(interviewer|befragt|sprecher-([3-9]|[1-9][0-9]+))$"
+                },
+                "parts": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "oneOf": [
+                      {
+                        "$ref": "#/definitions/token"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "start": {
+                            "type": "number",
+                            "minimum": 0
+                          },
+                          "end": {
+                            "type": "number",
+                            "minimum": 0
+                          },
+                          "kind": {
+                            "const": "aside"
+                          },
+                          "role": {
+                            "type": "string",
+                            "pattern": "^(interviewer|befragt|sprecher-([3-9]|[1-9][0-9]+))$"
+                          },
+                          "tokens": {
+                            "type": "array",
+                            "minItems": 1,
+                            "items": {
+                              "$ref": "#/definitions/token"
+                            }
+                          }
+                        },
+                        "required": [
+                          "start",
+                          "end",
+                          "kind",
+                          "role",
+                          "tokens"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "role",
+                "parts"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "start",
+          "end",
+          "role",
+          "sentences"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "notation": {
+      "type": "object",
+      "properties": {
+        "pause": {
+          "enum": [
+            "({duration})",
+            "[{duration}]",
+            "({duration}s)"
+          ]
+        },
+        "gap": {
+          "enum": [
+            "(unv.)",
+            "[unv.]",
+            "(unverständlich)",
+            "[inaudible]"
+          ]
+        },
+        "unclear": {
+          "enum": [
+            "({text}?)",
+            "[{text}?]"
+          ]
+        },
+        "vocal": {
+          "enum": [
+            "({text})",
+            "[{text}]",
+            "(({text}))"
+          ]
+        },
+        "incident": {
+          "enum": [
+            "({text})",
+            "[{text}]",
+            "(({text}))"
+          ]
+        },
+        "cut": {
+          "enum": [
+            "/",
+            "…",
+            "-"
+          ]
+        }
+      },
+      "required": [
+        "pause",
+        "gap",
+        "unclear",
+        "vocal",
+        "incident",
+        "cut"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "identifier",
+    "roles",
+    "changes",
+    "turns"
+  ],
+  "additionalProperties": false,
+  "definitions": {
+    "token": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "word"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "name"
+            },
+            "type": {
+              "enum": [
+                "person",
+                "ort",
+                "organisation",
+                "datum",
+                "sonstiges"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "pattern": "^\\[(Person|Ort|Organisation|Datum|Sonstiges) [1-9][0-9]*\\]$"
+            },
+            "prefix": {
+              "type": "string",
+              "pattern": "^[„“«\"('‘\\[\\s]*$"
+            },
+            "suffix": {
+              "type": "string",
+              "pattern": "^[.,!?;:…)\\]»”\"’‘'\\s]*$"
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind",
+            "type",
+            "text",
+            "prefix",
+            "suffix"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "pause"
+            },
+            "duration": {
+              "type": "number",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind",
+            "duration"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "gap"
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "cut"
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "vocal"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "incident"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "start": {
+              "type": "number",
+              "minimum": 0
+            },
+            "end": {
+              "type": "number",
+              "minimum": 0
+            },
+            "kind": {
+              "const": "unclear"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "start",
+            "end",
+            "kind",
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}
